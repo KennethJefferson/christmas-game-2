@@ -20,3 +20,6 @@ live; none of those belong in this folder.
 
 <!-- Append settled decisions with dates. Not open questions — those stay in conversation
      until they settle. -->
+
+- 2026-12-17. Jingle Blitz puts Santa in a platform arena. Players throw snowballs and dash through a toy invasion before the Frost King arrives.
+- 2026-12-17. Draw pixel art in Canvas and synthesize sound after a gesture. Use classic scripts for offline play.
